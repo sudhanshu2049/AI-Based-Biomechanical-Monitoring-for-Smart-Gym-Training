@@ -1,0 +1,31 @@
+serial:
+  port: COM11
+  baud_rate: 115200
+
+camera:
+  # Maximum frequency of saved biomechanical measurement rows during capture.
+  biomechanical_sample_interval_seconds: 0.25
+
+biomechanics:
+  bicep_curl:
+    # Prototype engineering thresholds; these are not clinical standards.
+    target_rom_degrees: 60.0
+    incomplete_rom_fraction: 0.80
+    shoulder_issue_excursion_degrees: 15.0
+    shoulder_zero_score_excursion_degrees: 30.0
+    minimum_shoulder_samples: 3
+    minimum_tempo_repetitions: 3
+    inconsistent_tempo_cv: 0.25
+    # Tempo score = max(0, 100 * (1 - relative deviation / scale)).
+    tempo_deviation_scale: 1.0
+    fqs_weights:
+      rom: 0.50
+      shoulder: 0.30
+      tempo: 0.20
+
+paths:
+  raw_imu: data/raw/imu
+  raw_videos: data/raw/videos
+  processed: data/processed
+  datasets: data/datasets
+  models: models

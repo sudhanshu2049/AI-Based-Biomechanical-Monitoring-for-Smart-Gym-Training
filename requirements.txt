@@ -1,0 +1,15 @@
+numpy<2
+pyarrow>=25,<26
+pandas<3
+pyserial
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+protobuf<5
+scipy
+PyYAML
+streamlit<1.45
+plotly
+scikit-learn
+SQLAlchemy>=2.0,<3.0
+PyMySQL>=1.1,<2.0
+python-dotenv>=1.0,<2.0

@@ -1,0 +1,22 @@
+{
+  "physical_alignment_confirmed": false,
+  "physical_alignment_method": "",
+  "alignment": {
+    "q_bicep_segment_from_sensor": [],
+    "q_forearm_segment_from_sensor": []
+  },
+  "hinge_axis": {
+    "axis_bicep_segment": [],
+    "positive_rotation_sign": null
+  },
+  "flexion_sign": null,
+  "dbci_tolerance_degrees": null,
+  "dbci_tolerance_source": "",
+  "synchronization_validation": {
+    "acquisition_sync_confirmed": false,
+    "method": "",
+    "receipt_latency_correction_seconds": null,
+    "timing_uncertainty_seconds": null,
+    "maximum_timing_uncertainty_seconds": null
+  }
+}

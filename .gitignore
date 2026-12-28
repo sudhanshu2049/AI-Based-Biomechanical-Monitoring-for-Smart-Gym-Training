@@ -1,0 +1,53 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment-specific secrets
+.env*
+!.env.example
+
+# Machine-local editor state
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated datasets, recordings, and temporary data
+data/raw/imu/*
+!data/raw/imu/.gitkeep
+data/raw/videos/*
+!data/raw/videos/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/datasets/*
+!data/datasets/.gitkeep
+datasets/
+recordings/
+captures/
+artifacts/
+logs/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.npy
+*.npz
+
+# Generated model artifacts
+models/*
+!models/.gitkeep
